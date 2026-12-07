@@ -1,15 +1,16 @@
 # TapTap Desktop
 
-The TapTap desktop app for Windows and Mac. Download the latest version from **[Releases](https://github.com/Blackbucks-Education/taptap_desktop_updater/releases/latest)**.
+The TapTap desktop app for Windows and Mac. Download the latest version from **[Releases](https://github.com/Blackbucks-Education/taptap_desktop_updater/releases/latest)** (open **Assets** at the bottom of the release).
 
 | Your computer | Download |
 |---|---|
-| Windows 10 / 11 | [`TapTap_x64-setup.exe`](https://github.com/Blackbucks-Education/taptap_desktop_updater/releases/latest) |
-| Mac with Apple Silicon (M1, M2, M3, M4, M5, M6 or newer) | [`TapTap_aarch64.dmg`](https://github.com/Blackbucks-Education/taptap_desktop_updater/releases/latest) |
+| Windows 10 / 11 | `TapTap_<version>_x64-setup.exe` |
+| Mac with Apple Silicon (M1, M2, M3, M4 or newer) | `TapTap_<version>_aarch64.dmg` |
+| Mac with Intel (macOS 11 Big Sur or newer) | `TapTap_<version>_x64.dmg` |
 
-Not sure which Mac you have? Click the Apple menu → **About This Mac**. If it says **Chip: Apple M…**, use the `.dmg`. Intel Macs aren't supported yet.
+Not sure which Mac you have? Click the Apple menu → **About This Mac**. **Chip: Apple M…** means Apple Silicon; **Processor: Intel…** means Intel.
 
-Once installed, the app updates itself.
+You only install once: after that the app updates itself.
 
 ## Installing
 
@@ -40,10 +41,16 @@ Right-clicking the app and choosing Open doesn't work on recent macOS. Use **Ope
 
 **"TapTap is damaged and can't be opened"?** You have an older build. Delete it and install the latest one.
 
+**"TapTap can't be opened" on an Intel Mac?** You downloaded the Apple Silicon file. Use `TapTap_<version>_x64.dmg`.
+
 ## Device check
 
 Press **Ctrl+Shift+D** (Windows) or **Cmd+Shift+D** (Mac) to open the Device check again. It's disabled during a test.
 
 ## Updates
 
-TapTap checks for updates in the background. When one is downloaded you'll see **"TapTap x.y.z is ready"** at the bottom right. Click **Restart now**, or **Later** to be reminded again later. It never updates during a test.
+TapTap checks for updates when it opens and every hour after that, and downloads them in the background. When an update is ready, a card at the bottom right says **"New version x.y.z is ready"** and counts down from 60 seconds. Save anything you're typing; TapTap then restarts itself into the new version and shows **"TapTap is updated to x.y.z"**. Click **Update now** to skip the wait.
+
+TapTap never updates during a test: the countdown waits until the test is over.
+
+If you're on version 0.4.1 or older, you'll see the old **"Restart now"** banner one last time. Click it to get the automatic updates.
